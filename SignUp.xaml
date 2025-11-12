@@ -1,0 +1,236 @@
+﻿<Window x:Class="WpfPro1._0.SignUp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfPro1._0"
+        mc:Ignorable="d"
+        Title="Sign Up" Height="566" Width="797"
+        WindowStyle="None" ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen" MouseDown="Window_MouseDown"
+        Background="Transparent"
+        AllowsTransparency="True">
+
+    <Border CornerRadius="20">
+        <Border.Background>
+            <ImageBrush ImageSource="/sources/back-image.jfif" />
+        </Border.Background>
+
+        <Border CornerRadius="20" BorderThickness="10" Opacity="0.8">
+            <Border.BorderBrush>
+                <LinearGradientBrush StartPoint="0,1" EndPoint="1,1">
+                    <GradientStop Color="#f6a6eb" Offset="0"/>
+                    <GradientStop Color="#ab6077" Offset="0.5"/>
+                    <GradientStop Color="#4d374d" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.BorderBrush>
+
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#ad4c72" Offset="0"/>
+                    <GradientStop Color="#77355a" Offset="0.5"/>
+                    <GradientStop Color="#54284c" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+           
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="5"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Button x:Name="btnMinimizar"
+                        Content="-"
+                        Foreground="White"
+                        Background="#63414f"
+                        Grid.Column="1" Click="btnMinimizar_Click"/>
+
+                    <Button x:Name="btnCerrar"
+                        Content="X"
+                        Foreground="White"
+                        Background="#f58c96"
+                        Grid.Column="2"
+                        Cursor="Hand" Click="btnCerrar_Click"/>
+
+                    <TextBlock Text="SIGN UP V.1.0.0"
+                           Foreground="#f8d1e9"
+                           FontFamily="Cascadia Mono"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           HorizontalAlignment="Left"
+                           Margin="10,0,0,0"/>
+                </Grid>
+
+             
+                <Grid Grid.Row="1">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition />
+                        <ColumnDefinition />
+                        <ColumnDefinition Width="40"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border CornerRadius="100" Grid.Column="0" Margin="10,10,27,10" Opacity="0.8">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                <GradientStop Color="#512e46" Offset="0"/>
+                                <GradientStop Color="#724058" Offset="0.4"/>
+                                <GradientStop Color="#a75b73" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                    </Border>
+
+                    <TextBlock Text="WELCOME!"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Top"
+                               FontSize="30"
+                               FontFamily="Cascadia Mono"
+                               Margin="0,288,0,0"
+                               Height="35"
+                               Width="140"/>
+
+                    <Image Source="/sources/man-icon2.png" Grid.Column="0" Margin="74,-3,91,123"/>
+                    <Button x:Name="btnBack"
+                            Content="← back"
+                            FontSize="15"
+                            VerticalContentAlignment="Center"
+                            HorizontalContentAlignment="Center"
+                            Margin="146,345,146,134"
+                            Click="btnBack_Click"/>
+
+                    <StackPanel Grid.Column="1" VerticalAlignment="Top" Orientation="Vertical" Margin="0,10,20,0" Height="522" Grid.ColumnSpan="2">
+
+                        <TextBlock Text="SIGN UP" Foreground="#ff9fb0"
+                                   FontWeight="UltraBold"
+                                   HorizontalAlignment="Center"
+                                   FontSize="30"
+                                   FontFamily="Cascadia Mono"/>
+
+                      
+                        <TextBlock Text="Name:" Foreground="White" HorizontalAlignment="Left" FontSize="22" FontFamily="Cascadia Mono"/>
+                        <TextBox x:Name="txtName"
+                                 Foreground="White"
+                                 FontSize="22"
+                                 Background="Transparent"
+                                 FontWeight="ExtraBlack"
+                                 BorderBrush="Gray"
+                                 BorderThickness="0,0,0,5"
+                                 Width="150"
+                                 HorizontalAlignment="Left"
+                                 TextChanged="txtName_TextChanged"/>
+
+
+                        <TextBlock Text="Last Name (Paternal):"
+                                   Foreground="White"
+                                   HorizontalAlignment="Left"
+                                   FontSize="22"
+                                   FontFamily="Cascadia Mono"
+                                   Margin="0,20,0,0"/>
+                        <TextBox x:Name="txtApp"
+                                 Foreground="White"
+                                 FontSize="22"
+                                 Background="Transparent"
+                                 FontWeight="ExtraBlack"
+                                 BorderBrush="Gray"
+                                 BorderThickness="0,0,0,5"
+                                 Width="265"
+                                 HorizontalAlignment="Left"
+                                 TextChanged="txtName_TextChanged"/>
+
+                     
+                        <TextBlock Text="Last Name (Maternal):"
+                                   Foreground="White"
+                                   HorizontalAlignment="Left"
+                                   FontSize="22"
+                                   FontFamily="Cascadia Mono"
+                                   Margin="0,20,0,0"/>
+                        <TextBox x:Name="txtApm"
+                                 Foreground="White"
+                                 FontSize="22"
+                                 Background="Transparent"
+                                 FontWeight="ExtraBlack"
+                                 BorderBrush="Gray"
+                                 BorderThickness="0,0,0,5"
+                                 Width="267"
+                                 HorizontalAlignment="Left"/>
+
+                    
+                        <TextBlock Text="Phone:" Foreground="White"
+                                   HorizontalAlignment="Left"
+                                   FontSize="22"
+                                   FontFamily="Cascadia Mono"
+                                   Margin="0,20,0,0"/>
+                        <TextBox x:Name="txtPhone"
+                                 Foreground="White"
+                                 FontSize="22"
+                                 Background="Transparent"
+                                 FontWeight="ExtraBlack"
+                                 BorderBrush="Gray"
+                                 BorderThickness="0,0,0,5"
+                                 Width="179"
+                                 HorizontalAlignment="Left"/>
+
+
+                        <TextBlock Text="Year of Birt:" Foreground="White"
+                                   HorizontalAlignment="Left"
+                                   FontSize="22"
+                                   FontFamily="Cascadia Mono"
+                                   Margin="0,20,0,0"/>
+                        <TextBox x:Name="txtYear"
+                                 Foreground="White"
+                                 FontSize="22"
+                                 Background="Transparent"
+                                 FontWeight="ExtraBlack"
+                                 BorderBrush="Gray"
+                                 BorderThickness="0,0,0,5"
+                                 Width="120"
+                                 HorizontalAlignment="Left"/>
+
+                        
+                        <TextBlock Text="Password:" Foreground="White"
+                                   HorizontalAlignment="Left"
+                                   FontSize="22"
+                                   FontFamily="Cascadia Mono"
+                                   Margin="0,20,0,0"/>
+                        <PasswordBox x:Name="txtpwd"
+                                     Foreground="White"
+                                     FontSize="22"
+                                     Background="Transparent"
+                                     FontWeight="ExtraBlack"
+                                     BorderBrush="Gray"
+                                     BorderThickness="0,0,0,5"
+                                     HorizontalAlignment="Left"
+                                     Width="272"/>
+                    </StackPanel>
+
+                
+                    <Button x:Name="btnSignUp"
+                            Grid.Column="2"
+                            Height="100"
+                            Width="30"
+                            Background="#130d1c"
+                            Cursor="Hand"
+                            Click="btnSignUp_Click">
+                        <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
+                            <TextBlock Text="S" FontFamily="Cascadia Mono" Foreground="White"/>
+                            <TextBlock Text="I" FontFamily="Cascadia Mono" Foreground="White"/>
+                            <TextBlock Text="G" FontFamily="Cascadia Mono" Foreground="White"/>
+                            <TextBlock Text="N" FontFamily="Cascadia Mono" Foreground="White"/>
+                            <TextBlock Text=" " FontFamily="Cascadia Mono" Foreground="White"/>
+                            <TextBlock Text="U" FontFamily="Cascadia Mono" Foreground="White"/>
+                            <TextBlock Text="P" FontFamily="Cascadia Mono" Foreground="White"/>
+                        </StackPanel>
+                    </Button>
+                </Grid>
+            </Grid>
+        </Border>
+    </Border>
+</Window>

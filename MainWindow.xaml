@@ -1,0 +1,163 @@
+﻿<Window x:Class="WpfPro1._0.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfPro1._0"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="510" Width="800"
+        WindowStyle="None" ResizeMode="NoResize"
+        MouseDown="Window_MouseDown"
+        WindowStartupLocation="CenterScreen"
+        Background="Transparent"
+        AllowsTransparency="True"
+      Icon="sources/Icon.png">
+
+    <Border CornerRadius="20">
+        <Border.Background>
+            <ImageBrush  ImageSource="/sources/back-image.jfif"/>
+        </Border.Background>
+        <Border  CornerRadius="20" BorderThickness="10" Opacity="0.8">
+            <Border.BorderBrush>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#72465d" Offset="0"/>
+                    <GradientStop Color="#4d374d" Offset="0.5"/>
+                    <GradientStop Color="#ab6077" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.BorderBrush>
+
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,1" EndPoint="1,0">
+                    <GradientStop Color="#ffbdf7" Offset="0.5"/>
+                    <GradientStop Color="#ffe4f8" Offset="0"/>
+                    <GradientStop Color="#fffefd" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="5"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Text="LOG IN V.1.0.0" Foreground="#4d374d"
+                               FontFamily="Cascadia Mono"
+                               Grid.Column="0"
+                               VerticalAlignment="Center"
+                               Margin="10,0,0,0"/>
+
+                    <Button x:Name="btnMinimizar"
+                            Content="-"
+                            Foreground="White"
+                            Background="#63414f"
+                            Grid.Column="1" Click="btnMinimizar_Click"
+                            Cursor="Hand"
+                            />
+
+                    <Button x:Name="btnCerrar"
+                            Content="X"
+                            Foreground="White"
+                            Background="#f58c96"
+                            Grid.Column="2"
+                            Cursor="Hand" Click="btnCerrar_Click"/>
+
+
+
+
+
+                </Grid>
+                <StackPanel Width="250" Grid.Row ="1" Orientation="Vertical"
+                            Margin="272,10,272,25">
+                    <Image Source="/sources/logo-Pajaro-Photoroom.png" Height="178" Width="211"/>
+                    <TextBlock Text="LOG IN"
+                               Foreground="#4d374d"
+                               FontFamily="Cascadia Mono"
+                               FontSize="32"
+                               HorizontalAlignment="Center"
+                               Margin="0,-20,0,0"/>
+
+
+                    <!--                  BOTON DE USUARIO          -->
+
+                    <TextBlock Text="Username: "
+                               Foreground="#4d374d"
+                               FontFamily="Cascadia Mono"
+                               FontSize="15"
+                               Margin="10,20,0,0"
+                               />
+                    <TextBox
+                        x:Name="txtUser" 
+                        FontSize="13"
+                        FontWeight="Medium"
+                        FontFamily="Cascadia Mono"
+                        BorderBrush="DarkGray"
+                        CaretBrush="LightBlue"
+                        Height="28"
+                        Foreground="Black"
+                        BorderThickness="0,0,0,1"
+                        VerticalContentAlignment="Center"
+                        Margin="0,5,0,0" Padding="40,0,0,0">
+                        
+                        <TextBox.Background>
+                            <ImageBrush ImageSource="/sources/tyni-logo-user-nb.png" Stretch="None" AlignmentX="Left" />
+                        </TextBox.Background>
+                        
+                    </TextBox>
+                    
+                     <!--                  BOTON DE CONTRASEÑA           -->
+                    <TextBlock Text="Password: "
+                               Foreground="#4d374d"
+                               FontFamily="Cascadia Mono"
+                               FontSize="15"
+                               Margin="10,20,0,0"
+                                />
+                    <PasswordBox
+                               x:Name="txtpass" 
+                               FontSize="13"
+                               FontWeight="Medium"
+                               FontFamily="Cascadia Mono"
+                               BorderBrush="DarkGray"
+                               CaretBrush="LightBlue"
+                               Height="28"
+                               Foreground="Black"
+                               BorderThickness="0,0,0,1"
+                               VerticalContentAlignment="Center"
+                               Margin="0,5,0,0" Padding="40,0,0,0">
+
+                        <PasswordBox.Background>
+                            <ImageBrush ImageSource="/sources/tiny-key.png" Stretch="None" AlignmentX="Left" />
+                        </PasswordBox.Background>
+
+                    </PasswordBox>
+
+                    <Button x:Name="btnLogin"
+                             FontFamily="Cascadia Mono"
+                          Content="LOG IN"
+                          Foreground="White"
+                          Background="#63414f"
+                          Grid.Column="1" Click="btnLogin_Click"
+                           Margin="0,20,0,0" Width="80" Height="26"
+                           Cursor="Hand"/>
+
+                    <Label  Content="Dont have an acount?"  Margin="0,10,0,0"
+                               />
+                    <Button Content="Press here" Width="100" 
+                            Margin="120,-20,0,0"  FontFamily="Cascadia Mono" Cursor="Hand" Click="btnSignUp_Click"/>
+
+
+
+                </StackPanel>
+            </Grid>
+
+
+        </Border>
+    </Border>
+
+</Window>
